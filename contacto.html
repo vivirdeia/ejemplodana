@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reservar plaza — Taller Dana</title>
+  <meta name="description" content="Reserva tu plaza en los cursos de cerámica del Taller Dana, en Elche.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__marca">Taller Dana</span>
+        <span class="logo__sub">Cerámica · Elche</span>
+      </a>
+
+      <button class="menu-boton" id="menuBoton" aria-expanded="false" aria-controls="menuPrincipal">
+        <span class="menu-boton__linea"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="menuPrincipal">
+        <a href="index.html#piezas">Piezas</a>
+        <a href="index.html#cursos">Cursos</a>
+        <a href="index.html#taller">El taller</a>
+        <a class="nav__cta" href="contacto.html">Reservar plaza</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="seccion seccion--estrecha">
+      <div class="contenedor">
+        <p class="eyebrow">Contacto</p>
+        <h1 class="pagina__titulo">Guardamos tu plaza</h1>
+        <p class="seccion__intro">
+          Escríbenos y te confirmamos por correo en menos de 24 horas.
+          También puedes llamar al 965 00 00 00 en horario de taller.
+        </p>
+
+        <form class="formulario" id="formularioContacto" novalidate>
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" required>
+            <p class="error" data-error-de="nombre"></p>
+          </div>
+
+          <div class="campo">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" required>
+            <p class="error" data-error-de="email"></p>
+          </div>
+
+          <div class="campo">
+            <label for="curso">Curso que te interesa</label>
+            <select id="curso" name="curso">
+              <option value="torno">Iniciación al torno — martes 18:00</option>
+              <option value="modelado">Modelado a mano — jueves 10:30</option>
+              <option value="finde">Taller suelto de fin de semana</option>
+              <option value="otro">Aún no lo sé</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje <span class="opcional">(opcional)</span></label>
+            <textarea id="mensaje" name="mensaje" rows="4" placeholder="¿Has trabajado antes con barro?"></textarea>
+          </div>
+
+          <button class="boton" type="submit">Enviar solicitud</button>
+
+          <p class="aviso" id="aviso" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__inner">
+      <p>Taller Dana · Elche, Alicante</p>
+      <p class="pie__nota">Sitio de ejemplo. Los datos y precios son ficticios.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

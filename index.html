@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Taller Dana — Cerámica artesanal en Elche</title>
+  <meta name="description" content="Taller de cerámica artesanal en Elche. Piezas hechas a mano y cursos de torno para todos los niveles.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+
+  <header class="cabecera">
+    <div class="contenedor cabecera__inner">
+      <a class="logo" href="index.html">
+        <span class="logo__marca">Taller Dana</span>
+        <span class="logo__sub">Cerámica · Elche</span>
+      </a>
+
+      <button class="menu-boton" id="menuBoton" aria-expanded="false" aria-controls="menuPrincipal">
+        <span class="menu-boton__linea"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+
+      <nav class="nav" id="menuPrincipal">
+        <a href="#piezas">Piezas</a>
+        <a href="#cursos">Cursos</a>
+        <a href="#taller">El taller</a>
+        <a class="nav__cta" href="contacto.html">Reservar plaza</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="contenedor hero__inner">
+        <p class="eyebrow">Desde 2016 · Carrer Major, Elche</p>
+        <h1 class="hero__titulo">
+          Barro, agua y<br>
+          <em>mil vueltas</em> de torno.
+        </h1>
+        <p class="hero__texto">
+          Hacemos vajilla de uso diario, pieza a pieza, cocida a 1.240 °C.
+          Y enseñamos a hacerla: cuatro alumnos por clase, un torno para cada uno.
+        </p>
+        <div class="hero__acciones">
+          <a class="boton" href="#cursos">Ver cursos</a>
+          <a class="boton boton--secundario" href="#piezas">Ver piezas</a>
+        </div>
+      </div>
+
+      <!-- Elemento decorativo: sección de una pieza torneada -->
+      <div class="hero__pieza" aria-hidden="true">
+        <div class="anillo anillo--1"></div>
+        <div class="anillo anillo--2"></div>
+        <div class="anillo anillo--3"></div>
+      </div>
+    </section>
+
+    <!-- PIEZAS -->
+    <section class="seccion" id="piezas">
+      <div class="contenedor">
+        <h2 class="seccion__titulo">Piezas</h2>
+        <p class="seccion__intro">
+          Serie corta, esmaltes propios. Todo apto para lavavajillas y microondas.
+        </p>
+
+        <div class="rejilla">
+          <article class="tarjeta">
+            <div class="tarjeta__color" style="--glaseado: #16386b"></div>
+            <h3>Cuenco Sal</h3>
+            <p>Gres blanco con esmalte azul cobalto. 14 cm de diámetro.</p>
+            <p class="precio">28 €</p>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta__color" style="--glaseado: #c98a2b"></div>
+            <h3>Taza Horta</h3>
+            <p>Esmalte ocre mate por fuera, brillante por dentro. 300 ml.</p>
+            <p class="precio">22 €</p>
+          </article>
+
+          <article class="tarjeta">
+            <div class="tarjeta__color" style="--glaseado: #7d8c7a"></div>
+            <h3>Plato Palmera</h3>
+            <p>Verde ceniza sobre gres oscuro. 24 cm, borde irregular.</p>
+            <p class="precio">34 €</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURSOS -->
+    <section class="seccion seccion--oscura" id="cursos">
+      <div class="contenedor">
+        <h2 class="seccion__titulo">Cursos</h2>
+        <p class="seccion__intro">
+          Grupos de cuatro personas. Material, cocción y delantal incluidos.
+        </p>
+
+        <ul class="lista-cursos">
+          <li>
+            <div class="curso__cabecera">
+              <h3>Iniciación al torno</h3>
+              <span class="curso__precio">90 €</span>
+            </div>
+            <p>Cuatro sesiones de dos horas. Sales con dos piezas cocidas y esmaltadas.</p>
+            <p class="curso__meta">Martes 18:00 · Quedan 2 plazas</p>
+          </li>
+          <li>
+            <div class="curso__cabecera">
+              <h3>Modelado a mano</h3>
+              <span class="curso__precio">70 €</span>
+            </div>
+            <p>Pellizco, churro y placa. Sin torno, ideal si empiezas de cero.</p>
+            <p class="curso__meta">Jueves 10:30 · Quedan 4 plazas</p>
+          </li>
+          <li>
+            <div class="curso__cabecera">
+              <h3>Taller suelto de fin de semana</h3>
+              <span class="curso__precio">35 €</span>
+            </div>
+            <p>Tres horas, una pieza. Te la enviamos a casa cuando salga del horno.</p>
+            <p class="curso__meta">Sábados 11:00 · Completo hasta septiembre</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- EL TALLER -->
+    <section class="seccion" id="taller">
+      <div class="contenedor dos-columnas">
+        <div>
+          <h2 class="seccion__titulo">El taller</h2>
+          <p>
+            Estamos en un bajo de la calle Major, con dos hornos eléctricos, seis tornos
+            y una ventana grande que da al patio. Si pasas por delante y la puerta está
+            abierta, entra a mirar.
+          </p>
+          <p>
+            Dana Ferrer lleva el taller desde 2016, después de diez años haciendo
+            producción para restaurantes de la zona.
+          </p>
+        </div>
+        <dl class="datos">
+          <div><dt>Dirección</dt><dd>Carrer Major, 12 · 03203 Elche</dd></div>
+          <div><dt>Horario</dt><dd>Martes a sábado, 10:00–14:00 y 17:00–20:30</dd></div>
+          <div><dt>Teléfono</dt><dd>965 00 00 00</dd></div>
+          <div><dt>Correo</dt><dd>hola@tallerdana.example</dd></div>
+        </dl>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__inner">
+      <p>Taller Dana · Elche, Alicante</p>
+      <p class="pie__nota">Sitio de ejemplo. Los datos y precios son ficticios.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
